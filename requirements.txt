@@ -1,0 +1,5 @@
+langchain_community 
+ipykernel
+pypdf
+beautifulsoup4
+wikipedia
